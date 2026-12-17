@@ -1,9 +1,0 @@
-# Chinese translations for Furo theme
-# "On this page" string override
-msgid ""
-msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
-msgid "On this page"
-msgstr "本页内容"

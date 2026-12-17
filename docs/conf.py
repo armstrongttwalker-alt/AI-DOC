@@ -17,16 +17,12 @@ source_suffix = {
 }
 
 language = 'zh_CN'
-locale_dirs = ['locales/']
-gettext_compact = False
 
-html_theme = 'furo'
+html_theme = 'pydata_sphinx_theme'
 
 html_theme_options = {
-    "light_css_variables": {
-        "color-brand-primary": "#2980b9",
-        "color-brand-content": "#2980b9",
-    },
+    "navigation_depth": 2,
+    "show_prev_next": True,
 }
 
 # sphinx-llm（NVIDIA）：生成 llms.txt 和每页 Markdown 镜像
