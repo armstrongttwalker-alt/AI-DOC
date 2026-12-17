@@ -27,10 +27,9 @@ html_theme_options = {
     'sticky_navigation': True,
 }
 
-# sphinx-llm：生成 llms.txt 和每页 Markdown 镜像
-llms_txt_enabled = True
-llms_txt_full_build = True
-llms_txt_description = '技术写作 / 文档工程行业观察，追踪 TC、文档工程、AI × 文档领域最新动态。'
+# sphinx-llm（NVIDIA）：生成 llms.txt 和每页 Markdown 镜像
+llms_txt_full_build = True       # 同时生成 llms-full.txt（完整内容版）
+llms_txt_nested_enabled = True   # 每个子目录生成独立的 llms.txt
 
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
