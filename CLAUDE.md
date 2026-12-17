@@ -21,7 +21,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 「本周」→ 近 7 天；「本月」→ 本月 1 日到今天
 - 未指定 → 接着 `reports/` 下最新一期的结束日期往下增量抓取；目录为空时默认近 7 天
 
-**产出路径：** 任何模式统一用起止日期命名：`reports/YYYY-MM-DD_YYYY-MM-DD.md`（如 `reports/2026-12-10_2026-12-17.md`）
+**产出路径：** 任何模式统一用起止日期命名：`docs/reports/YYYY-MM-DD_YYYY-MM-DD.md`（如 `docs/reports/2026-12-10_2026-12-17.md`）。报告写入 Sphinx 源目录 `docs/` 内，站点由 Read the Docs 从 `docs/` 构建发布。
 
 ## 维护来源清单
 
