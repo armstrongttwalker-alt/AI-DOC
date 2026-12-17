@@ -33,6 +33,9 @@ llms_txt_nested_enabled = True   # 每个子目录生成独立的 llms.txt
 
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
+html_static_path = ['_static']
+html_css_files = ['custom.css']
+
 myst_enable_extensions = [
     'colon_fence',
 ]

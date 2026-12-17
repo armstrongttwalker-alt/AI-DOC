@@ -1,0 +1,4 @@
+/* 覆盖 RTD 主题的内容宽度限制 */
+.wy-nav-content {
+    max-width: none;
+}
