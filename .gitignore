@@ -1,0 +1,10 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+*.swp
+
+# 本地调试草稿（不进版本库）
+drafts/
