@@ -16,7 +16,9 @@ source_suffix = {
     '.md': 'markdown',
 }
 
-master_doc = 'index'
+language = 'zh_CN'
+locale_dirs = ['locales/']
+gettext_compact = False
 
 html_theme = 'furo'
 
