@@ -8,7 +8,6 @@ author = 'armstrongttwalker-alt'
 
 extensions = [
     'myst_parser',
-    'sphinx_rtd_theme',
     'sphinx_llm.txt',
 ]
 
@@ -19,12 +18,13 @@ source_suffix = {
 
 master_doc = 'index'
 
-html_theme = 'sphinx_rtd_theme'
+html_theme = 'furo'
 
 html_theme_options = {
-    'navigation_depth': 2,
-    'collapse_navigation': False,
-    'sticky_navigation': True,
+    "light_css_variables": {
+        "color-brand-primary": "#2980b9",
+        "color-brand-content": "#2980b9",
+    },
 }
 
 # sphinx-llm（NVIDIA）：生成 llms.txt 和每页 Markdown 镜像
@@ -34,7 +34,6 @@ llms_txt_nested_enabled = True   # 每个子目录生成独立的 llms.txt
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
 html_static_path = ['_static']
-html_css_files = ['custom.css']
 
 myst_enable_extensions = [
     'colon_fence',
