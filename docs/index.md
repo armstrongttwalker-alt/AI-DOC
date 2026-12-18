@@ -8,3 +8,10 @@
 
 reports/2026-12-10_2026-12-17
 ```
+
+```{toctree}
+:maxdepth: 1
+:caption: 专题调研
+
+topics/2026-12-18_multi-agent-doc-team
+```
