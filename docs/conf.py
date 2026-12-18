@@ -18,12 +18,22 @@ source_suffix = {
 
 language = 'zh_CN'
 
-html_theme = 'pydata_sphinx_theme'
+html_theme = 'furo'
 
 html_theme_options = {
-    "navigation_depth": 2,
-    "show_prev_next": True,
+    "light_css_variables": {
+        "color-brand-primary": "#2962ff",
+        "color-brand-content": "#2962ff",
+        "font-stack": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "font-stack--monospace": "'JetBrains Mono', 'Fira Code', monospace",
+    },
+    "dark_css_variables": {
+        "color-brand-primary": "#82aaff",
+        "color-brand-content": "#82aaff",
+    },
 }
+
+templates_path = ['_templates']
 
 # sphinx-llm（NVIDIA）：生成 llms.txt 和每页 Markdown 镜像
 llms_txt_full_build = True       # 同时生成 llms-full.txt（完整内容版）

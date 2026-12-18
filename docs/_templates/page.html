@@ -1,0 +1,15 @@
+{% extends "!page.html" %}
+{% block right_sidebar %}
+<div class="toc-sticky toc-scroll">
+  {%- if toc %}
+  <div class="toc-title-container">
+    <span class="toc-title">当前页面</span>
+  </div>
+  <div class="toc-tree-container">
+    <div class="toc-tree">
+      {{ toc }}
+    </div>
+  </div>
+  {%- endif %}
+</div>
+{% endblock %}
